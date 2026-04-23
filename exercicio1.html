@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>exercicio 1</title>
+</head>
+<body>
+
+    <h1>Lista de Itens</h1>
+
+    <ul id="minhaLista">
+        <!-- Itens serão adicionados aqui -->
+    </ul>
+
+    <button id="adicionarItem">Adicionar Item</button>
+    <script>
+        const botaoAdicionar = document.getElementById('adicionarItem');
+        const lista = document.getElementById('minhaLista');
+
+        botaoAdicionar.addEventListener('click', function() {
+            const novoItem = document.createElement('li'); // Cria um novo elemento li
+            novoItem.textContent = 'Novo Item'; // Define o texto do item
+            lista.appendChild(novoItem); // Adiciona o novo item à lista
+        });
+
+    </script>
+</body>
+</html>

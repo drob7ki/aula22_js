@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>exercicio 2</title>
+</head>
+<body>
+
+    <h1>Lista de Itens</h1>
+
+    <!-- ul = criar lista não ordenada, li = criar item da lista -->
+    <ul id="minhaLista">
+        <!-- Itens serão adicionados aqui -->
+    </ul>
+
+    <button onclick="adicionarItens()">Adicionar Itens</button>
+
+    <script>
+        function adicionarItens() {
+            const lista = document.getElementById('minhaLista');
+            const fragmento = document.createDocumentFragment(); // Cria um DocumentFragment
+
+            for (let i = 1; i <= 5; i++) {
+                const novoItem = document.createElement('li'); // Cria um novo elemento li
+                novoItem.textContent = 'Item ' + i; // Define o texto do item
+                fragmento.appendChild(novoItem); // Adiciona o item ao fragmento
+            }
+
+            lista.appendChild(fragmento); // Adiciona o fragmento à lista
+        }
+
+        </script>
+
+</body>
+</html>
